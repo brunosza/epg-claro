@@ -5,7 +5,7 @@ TVG-ID ERRADO NA LISTA (5) - acerte o EPG destes à mão no TiviMate
   ESPN HD²  (tvg-id ESPN4.br = ESPN 4 HD)
   ESPN HD³  (tvg-id ESPN2.br = ESPN 2)
 
-CASADOS (869)
+CASADOS (868)
   A&E 4K  ->  A&E
   A&E FHD  ->  A&E
   A&E H265  ->  A&E
@@ -68,7 +68,6 @@ CASADOS (869)
   BIS SD  ->  BIS
   BIS UHD  ->  BIS
   BLOOMBERG  ->  Bloomberg HD  [fonte extra 2]
-  BOOMERANG  ->  Boomerang HD  [fonte extra 2]
   Band Belém HD  ->  Band Belém  [fonte extra 2]
   Band Brasília HD  ->  Band Brasília HD  [fonte extra 2]
   Band Minas FHD  ->  Band Minas HD  [fonte extra 2]
@@ -999,7 +998,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (121)
   Woohoo HD
   ZooMoo HD
 
-SEM GRADE NA CLARO (3430)
+SEM GRADE NA CLARO (3431)
   ##### IT-  MOVIES |#####
   ##### IT- EGLE/ PRIFAMILLA MOVIES |#####
   ##### IT- KIDS|#####
@@ -1204,6 +1203,7 @@ SEM GRADE NA CLARO (3430)
   BM&C SD
   BM&C UHD
   BOM SOM HD
+  BOOMERANG
   BORU - Esquadrão Lobo
   BR: Apple TV 01
   BR: Apple TV 02
