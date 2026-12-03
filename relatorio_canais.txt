@@ -141,11 +141,11 @@ CASADOS (869)
   Cartoon Network HD  ->  Cartoon Network
   Cartoon Network SD  ->  Cartoon Network
   Cartoon Network UHD  ->  Cartoon Network
-  Cartoonito FHD  ->  cartoonito
-  Cartoonito H265  ->  cartoonito
-  Cartoonito HD  ->  cartoonito
-  Cartoonito SD  ->  cartoonito
-  Cartoonito UHD  ->  cartoonito
+  Cartoonito FHD  ->  Cartoonito HD
+  Cartoonito H265  ->  Cartoonito HD
+  Cartoonito HD  ->  Cartoonito HD
+  Cartoonito SD  ->  Cartoonito HD
+  Cartoonito UHD  ->  Cartoonito HD
   Cinemax FHD  ->  Cinemax
   Cinemax H265  ->  Cinemax
   Cinemax HD  ->  Cinemax
@@ -503,7 +503,7 @@ CASADOS (869)
   OFF SD  ->  Off
   OFF UHD  ->  Off
   PREMIERE 2 4K  ->  Premiere 2
-  PREMIERE CLUBES 4K  ->  Premiere Clubes HD  [fonte extra 2]
+  PREMIERE CLUBES 4K  ->  Premiere Clubes HD
   Playboy FHD  ->  Playboy HD
   Playboy H265  ->  Playboy HD
   Playboy HD  ->  Playboy HD
@@ -580,17 +580,17 @@ CASADOS (869)
   Premiere 8 SD³  ->  Premiere 8 HD  [fonte extra 2]
   Premiere 8 SD¹  ->  Premiere 8 HD  [fonte extra 2]
   Premiere 8 UHD  ->  Premiere 8 HD  [fonte extra 2]
-  Premiere Clubes FHD²  ->  Premiere Clubes HD  [fonte extra 2]
-  Premiere Clubes FHD³  ->  Premiere Clubes HD  [fonte extra 2]
-  Premiere Clubes FHD¹  ->  Premiere Clubes HD  [fonte extra 2]
-  Premiere Clubes H265  ->  Premiere Clubes HD  [fonte extra 2]
-  Premiere Clubes HD²  ->  Premiere Clubes HD  [fonte extra 2]
-  Premiere Clubes HD³  ->  Premiere Clubes HD  [fonte extra 2]
-  Premiere Clubes HD¹  ->  Premiere Clubes HD  [fonte extra 2]
-  Premiere Clubes SD²  ->  Premiere Clubes HD  [fonte extra 2]
-  Premiere Clubes SD³  ->  Premiere Clubes HD  [fonte extra 2]
-  Premiere Clubes SD¹  ->  Premiere Clubes HD  [fonte extra 2]
-  Premiere Clubes UHD  ->  Premiere Clubes HD  [fonte extra 2]
+  Premiere Clubes FHD²  ->  Premiere Clubes HD
+  Premiere Clubes FHD³  ->  Premiere Clubes HD
+  Premiere Clubes FHD¹  ->  Premiere Clubes HD
+  Premiere Clubes H265  ->  Premiere Clubes HD
+  Premiere Clubes HD²  ->  Premiere Clubes HD
+  Premiere Clubes HD³  ->  Premiere Clubes HD
+  Premiere Clubes HD¹  ->  Premiere Clubes HD
+  Premiere Clubes SD²  ->  Premiere Clubes HD
+  Premiere Clubes SD³  ->  Premiere Clubes HD
+  Premiere Clubes SD¹  ->  Premiere Clubes HD
+  Premiere Clubes UHD  ->  Premiere Clubes HD
   Prime Box Brazil FHD  ->  Prime Box Brazil
   Prime Box Brazil H265  ->  Prime Box Brazil
   Prime Box Brazil HD  ->  Prime Box Brazil
@@ -717,11 +717,11 @@ CASADOS (869)
   TELECINE PREMIUM HD (CANAIS LEGENDADOS)  ->  Telecine Premium
   TELECINE TOUCH H265 (CANAIS LEGENDADOS)  ->  Telecine Touch
   TELECINE TOUCH HD ( CANAIS LEGENDADOS)  ->  Telecine Touch
-  TLC FHD  ->  TLC HD ³
-  TLC H265  ->  TLC HD ³
-  TLC HD  ->  TLC HD ³
-  TLC SD  ->  TLC HD ³
-  TLC UHD  ->  TLC HD ³
+  TLC FHD  ->  TLC
+  TLC H265  ->  TLC
+  TLC HD  ->  TLC
+  TLC SD  ->  TLC
+  TLC UHD  ->  TLC
   TNT 4K  ->  TNT
   TNT 4K  ->  TNT
   TNT FHD  ->  TNT
@@ -771,11 +771,11 @@ CASADOS (869)
   TV Pai Eterno FHD  ->  TV Pai Eterno
   TV Pai Eterno FHD  ->  TV Pai Eterno
   TV RECORD HD  ->  Record
-  TV Ra Tim Bum FHD  ->  TV Rá Tim Bum HD ³
-  TV Ra Tim Bum H265  ->  TV Rá Tim Bum HD ³
-  TV Ra Tim Bum HD  ->  TV Rá Tim Bum HD ³
-  TV Ra Tim Bum SD  ->  TV Rá Tim Bum HD ³
-  TV Ra Tim Bum UHD  ->  TV Rá Tim Bum HD ³
+  TV Ra Tim Bum FHD  ->  TV Rá Tim Bum
+  TV Ra Tim Bum H265  ->  TV Rá Tim Bum
+  TV Ra Tim Bum HD  ->  TV Rá Tim Bum
+  TV Ra Tim Bum SD  ->  TV Rá Tim Bum
+  TV Ra Tim Bum UHD  ->  TV Rá Tim Bum
   TV Uniao FHD  ->  TV União HD  [fonte extra 2]
   TV Uniao H265  ->  TV União HD  [fonte extra 2]
   TV Uniao HD  ->  TV União HD  [fonte extra 2]
@@ -876,7 +876,7 @@ CASADOS (869)
   Zoomoo SD  ->  ZooMoo
   Zoomoo UHD  ->  ZooMoo
 
-CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
+CANAIS DA CLARO SEM PAR NA SUA LISTA (121)
    TV Brasil 2
    Universal TV HD
   A&E HD
@@ -901,7 +901,6 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Canal Legislativo
   Canal de Vendas NET
   Cartoon Network HD
-  Cartoonito HD
   Cinecanal
   Cinemax HD ³
   Combate HD
@@ -951,6 +950,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Playboy TV 
   Polishop
   Premiere 3
+  Premiere Clubes
   Premiere HD 2
   Prime Box Brazil HD ³
   RAI International
@@ -971,7 +971,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   SporTV HD ³
   Studio Universal HD
   Syfy HD
-  TLC
+  TLC HD ³
   TNT HD ³
   TV Brasil HD
   TV Climatempo
@@ -979,7 +979,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   TV Escola
   TV Justiça
   TV Korea
-  TV Rá Tim Bum
+  TV Rá Tim Bum HD ³
   TV Senado
   TV5 Monde
   Telecine Action HD ³
@@ -997,6 +997,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Warner Channel HD
   Woohoo HD
   ZooMoo HD
+  cartoonito
 
 SEM GRADE NA CLARO (3430)
   ##### IT-  MOVIES |#####
