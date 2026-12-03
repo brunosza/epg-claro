@@ -12,5 +12,5 @@ Fonte extra 2: 593 canais com grade
 Fonte extra 3: 290 canais com grade
 869 canais da sua lista ligados à Claro, 3430 sem par (veja relatorio_canais.txt)
 0 títulos com código da Claro limpos
-OK: 227 canais, 41621 programas -> site/epg_claro.xml.gz
-Atualizado em 2026-12-03 09:47 UTC
+OK: 227 canais, 42468 programas -> site/epg_claro.xml.gz
+Atualizado em 2026-12-03 20:24 UTC
