@@ -141,11 +141,11 @@ CASADOS (869)
   Cartoon Network HD  ->  Cartoon Network
   Cartoon Network SD  ->  Cartoon Network
   Cartoon Network UHD  ->  Cartoon Network
-  Cartoonito FHD  ->  Cartoonito HD
-  Cartoonito H265  ->  Cartoonito HD
-  Cartoonito HD  ->  Cartoonito HD
-  Cartoonito SD  ->  Cartoonito HD
-  Cartoonito UHD  ->  Cartoonito HD
+  Cartoonito FHD  ->  cartoonito
+  Cartoonito H265  ->  cartoonito
+  Cartoonito HD  ->  cartoonito
+  Cartoonito SD  ->  cartoonito
+  Cartoonito UHD  ->  cartoonito
   Cinemax FHD  ->  Cinemax
   Cinemax H265  ->  Cinemax
   Cinemax HD  ->  Cinemax
@@ -503,7 +503,7 @@ CASADOS (869)
   OFF SD  ->  Off
   OFF UHD  ->  Off
   PREMIERE 2 4K  ->  Premiere 2
-  PREMIERE CLUBES 4K  ->  Premiere Clubes HD
+  PREMIERE CLUBES 4K  ->  Premiere Clubes
   Playboy FHD  ->  Playboy HD
   Playboy H265  ->  Playboy HD
   Playboy HD  ->  Playboy HD
@@ -580,17 +580,17 @@ CASADOS (869)
   Premiere 8 SD³  ->  Premiere 8 HD  [fonte extra 2]
   Premiere 8 SD¹  ->  Premiere 8 HD  [fonte extra 2]
   Premiere 8 UHD  ->  Premiere 8 HD  [fonte extra 2]
-  Premiere Clubes FHD²  ->  Premiere Clubes HD
-  Premiere Clubes FHD³  ->  Premiere Clubes HD
-  Premiere Clubes FHD¹  ->  Premiere Clubes HD
-  Premiere Clubes H265  ->  Premiere Clubes HD
-  Premiere Clubes HD²  ->  Premiere Clubes HD
-  Premiere Clubes HD³  ->  Premiere Clubes HD
-  Premiere Clubes HD¹  ->  Premiere Clubes HD
-  Premiere Clubes SD²  ->  Premiere Clubes HD
-  Premiere Clubes SD³  ->  Premiere Clubes HD
-  Premiere Clubes SD¹  ->  Premiere Clubes HD
-  Premiere Clubes UHD  ->  Premiere Clubes HD
+  Premiere Clubes FHD²  ->  Premiere Clubes
+  Premiere Clubes FHD³  ->  Premiere Clubes
+  Premiere Clubes FHD¹  ->  Premiere Clubes
+  Premiere Clubes H265  ->  Premiere Clubes
+  Premiere Clubes HD²  ->  Premiere Clubes
+  Premiere Clubes HD³  ->  Premiere Clubes
+  Premiere Clubes HD¹  ->  Premiere Clubes
+  Premiere Clubes SD²  ->  Premiere Clubes
+  Premiere Clubes SD³  ->  Premiere Clubes
+  Premiere Clubes SD¹  ->  Premiere Clubes
+  Premiere Clubes UHD  ->  Premiere Clubes
   Prime Box Brazil FHD  ->  Prime Box Brazil
   Prime Box Brazil H265  ->  Prime Box Brazil
   Prime Box Brazil HD  ->  Prime Box Brazil
@@ -901,6 +901,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (121)
   Canal Legislativo
   Canal de Vendas NET
   Cartoon Network HD
+  Cartoonito HD
   Cinecanal
   Cinemax HD ³
   Combate HD
@@ -950,7 +951,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (121)
   Playboy TV 
   Polishop
   Premiere 3
-  Premiere Clubes
+  Premiere Clubes HD
   Premiere HD 2
   Prime Box Brazil HD ³
   RAI International
@@ -997,7 +998,6 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (121)
   Warner Channel HD
   Woohoo HD
   ZooMoo HD
-  cartoonito
 
 SEM GRADE NA CLARO (3430)
   ##### IT-  MOVIES |#####
