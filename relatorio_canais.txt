@@ -551,7 +551,7 @@ CASADOS (797)
   Prime Box Brazil HD  ->  Prime Box Brazil
   Prime Box Brazil SD  ->  Prime Box Brazil
   Prime Box Brazil UHD  ->  Prime Box Brazil
-  RECORD SP 4K  ->  Record HD
+  RECORD SP 4K  ->  Record
   REDE TV! 4K  ->  Rede TV
   RIT FHD  ->  RIT TV
   Record News FHD  ->  Record News 
@@ -559,11 +559,11 @@ CASADOS (797)
   Record News HD  ->  Record News 
   Record News SD  ->  Record News 
   Record News UHD  ->  Record News 
-  Record SP FHD  ->  Record HD
-  Record SP H265  ->  Record HD
-  Record SP HD  ->  Record HD
-  Record SP SD  ->  Record HD
-  Record SP UHD  ->  Record HD
+  Record SP FHD  ->  Record
+  Record SP H265  ->  Record
+  Record SP HD  ->  Record
+  Record SP SD  ->  Record
+  Record SP UHD  ->  Record
   Rede Brasil HD  ->  Rede Brasil HD  [fonte extra 1]
   Rede Gospel FHD  ->  Rede Gospel
   Rede Gospel H265  ->  Rede Gospel
@@ -710,7 +710,7 @@ CASADOS (797)
   TV GLOBO SD  ->  Globo
   TV Pai Eterno FHD  ->  TV Pai Eterno
   TV Pai Eterno FHD  ->  TV Pai Eterno
-  TV RECORD HD  ->  Record HD
+  TV RECORD HD  ->  Record
   TV Ra Tim Bum FHD  ->  TV Rá Tim Bum
   TV Ra Tim Bum H265  ->  TV Rá Tim Bum
   TV Ra Tim Bum HD  ->  TV Rá Tim Bum
@@ -882,7 +882,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Premiere HD 2
   Prime Box Brazil HD ³
   RAI International
-  Record
+  Record HD
   Rede 21
   Rede Gospel HD
   Rede TV HD
