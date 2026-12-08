@@ -450,11 +450,11 @@ CASADOS (797)
   Multishow HD  ->  Multishow
   Multishow SD  ->  Multishow
   Multishow UHD  ->  Multishow
-  Music Box Brazil FHD  ->  Music Box Brazil HD ³
-  Music Box Brazil H265  ->  Music Box Brazil HD ³
-  Music Box Brazil HD  ->  Music Box Brazil HD ³
-  Music Box Brazil SD  ->  Music Box Brazil HD ³
-  Music Box Brazil UHD  ->  Music Box Brazil HD ³
+  Music Box Brazil FHD  ->  Music Box Brazil
+  Music Box Brazil H265  ->  Music Box Brazil
+  Music Box Brazil HD  ->  Music Box Brazil
+  Music Box Brazil SD  ->  Music Box Brazil
+  Music Box Brazil UHD  ->  Music Box Brazil
   NATIONAL GEOGRAPHIC  FHD  ->  National Geographic
   NATIONAL GEOGRAPHIC SD  ->  National Geographic
   National Geographic H265  ->  National Geographic
@@ -868,7 +868,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Modo viagem HD
   Mosaico Multijogos
   Multishow HD ³
-  Music Box Brazil
+  Music Box Brazil HD ³
   NHK World Premium
   National Geographic HD ³
   Off HD ³
