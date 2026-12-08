@@ -1,7 +1,7 @@
 TVG-ID ERRADO NA LISTA (4) - acerte o EPG destes à mão no TiviMate
   Cartoonito H265  (tvg-id CartoonNetwork.br = Cartoon Network)
-  ESPN FHD²  (tvg-id ESPN4.br = Espn 4)
-  ESPN HD²  (tvg-id ESPN4.br = Espn 4)
+  ESPN FHD²  (tvg-id ESPN4.br = ESPN 4)
+  ESPN HD²  (tvg-id ESPN4.br = ESPN 4)
   ESPN HD³  (tvg-id ESPN2.br = ESPN 2)
 
 CASADOS (797)
@@ -225,15 +225,15 @@ CASADOS (797)
   ESPN 3 SD²  ->  ESPN 3 HD  [fonte extra 1]
   ESPN 3 SD³  ->  ESPN 3 HD  [fonte extra 1]
   ESPN 3 UHD  ->  ESPN 3 HD  [fonte extra 1]
-  ESPN 4 4K  ->  Espn 4  [fonte extra 3]
-  ESPN 4 FHD²  ->  Espn 4  [fonte extra 3]
-  ESPN 4 FHD¹  ->  Espn 4  [fonte extra 3]
-  ESPN 4 H265  ->  Espn 4  [fonte extra 3]
-  ESPN 4 HD²  ->  Espn 4  [fonte extra 3]
-  ESPN 4 HD¹  ->  Espn 4  [fonte extra 3]
-  ESPN 4 SD²  ->  Espn 4  [fonte extra 3]
-  ESPN 4 SD¹  ->  Espn 4  [fonte extra 3]
-  ESPN 4 UHD  ->  Espn 4  [fonte extra 3]
+  ESPN 4 4K  ->  ESPN 4  [fonte extra 3]
+  ESPN 4 FHD²  ->  ESPN 4  [fonte extra 3]
+  ESPN 4 FHD¹  ->  ESPN 4  [fonte extra 3]
+  ESPN 4 H265  ->  ESPN 4  [fonte extra 3]
+  ESPN 4 HD²  ->  ESPN 4  [fonte extra 3]
+  ESPN 4 HD¹  ->  ESPN 4  [fonte extra 3]
+  ESPN 4 SD²  ->  ESPN 4  [fonte extra 3]
+  ESPN 4 SD¹  ->  ESPN 4  [fonte extra 3]
+  ESPN 4 UHD  ->  ESPN 4  [fonte extra 3]
   ESPN 4K  ->  ESPN  [fonte extra 1]
   ESPN 5 FHD²  ->  ESPN 5  [fonte extra 1]
   ESPN 5 FHD¹  ->  ESPN 5  [fonte extra 1]
@@ -450,11 +450,11 @@ CASADOS (797)
   Multishow HD  ->  Multishow
   Multishow SD  ->  Multishow
   Multishow UHD  ->  Multishow
-  Music Box Brazil FHD  ->  Music Box Brazil
-  Music Box Brazil H265  ->  Music Box Brazil
-  Music Box Brazil HD  ->  Music Box Brazil
-  Music Box Brazil SD  ->  Music Box Brazil
-  Music Box Brazil UHD  ->  Music Box Brazil
+  Music Box Brazil FHD  ->  Music Box Brazil HD ³
+  Music Box Brazil H265  ->  Music Box Brazil HD ³
+  Music Box Brazil HD  ->  Music Box Brazil HD ³
+  Music Box Brazil SD  ->  Music Box Brazil HD ³
+  Music Box Brazil UHD  ->  Music Box Brazil HD ³
   NATIONAL GEOGRAPHIC  FHD  ->  National Geographic
   NATIONAL GEOGRAPHIC SD  ->  National Geographic
   National Geographic H265  ->  National Geographic
@@ -868,7 +868,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Modo viagem HD
   Mosaico Multijogos
   Multishow HD ³
-  Music Box Brazil HD ³
+  Music Box Brazil
   NHK World Premium
   National Geographic HD ³
   Off HD ³
