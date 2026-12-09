@@ -94,10 +94,10 @@ CASADOS (797)
   CNN Brasil HD  ->  CNN Brasil
   CNN Brasil SD  ->  CNN Brasil
   CNN Brasil UHD  ->  CNN Brasil
-  COMBATE  ->  Combate
-  COMBATE 4K  ->  Combate
-  COMBATE FHD  ->  Combate
-  COMBATE HD  ->  Combate
+  COMBATE  ->  Combate HD
+  COMBATE 4K  ->  Combate HD
+  COMBATE FHD  ->  Combate HD
+  COMBATE HD  ->  Combate HD
   Canal Brasil FHD  ->  Canal Brasil
   Canal Brasil H265  ->  Canal Brasil
   Canal Brasil HD  ->  Canal Brasil
@@ -136,11 +136,11 @@ CASADOS (797)
   Cinemax HD  ->  Cinemax
   Cinemax SD  ->  Cinemax
   Cinemax UHD  ->  Cinemax
-  Combate FHD  ->  Combate
-  Combate H265  ->  Combate
-  Combate HD  ->  Combate
-  Combate SD  ->  Combate
-  Combate UHD  ->  Combate
+  Combate FHD  ->  Combate HD
+  Combate H265  ->  Combate HD
+  Combate HD  ->  Combate HD
+  Combate SD  ->  Combate HD
+  Combate UHD  ->  Combate HD
   Cultura FHD  ->  Cultura
   Cultura H265  ->  Cultura
   Cultura HD  ->  Cultura
@@ -792,18 +792,18 @@ CASADOS (797)
   Warner Channel SD  ->  Warner Channel
   Warner Channel SD [LEG]  ->  Warner Channel
   Warner Channel UHD  ->  Warner Channel
-  Woohoo FHD  ->  Woohoo HD
-  Woohoo H265  ->  Woohoo HD
-  Woohoo HD  ->  Woohoo HD
-  Woohoo SD  ->  Woohoo HD
-  Woohoo UHD  ->  Woohoo HD
+  Woohoo FHD  ->  Woohoo
+  Woohoo H265  ->  Woohoo
+  Woohoo HD  ->  Woohoo
+  Woohoo SD  ->  Woohoo
+  Woohoo UHD  ->  Woohoo
   Zoomoo FHD  ->  ZooMoo
   Zoomoo H265  ->  ZooMoo
   Zoomoo HD  ->  ZooMoo
   Zoomoo SD  ->  ZooMoo
   Zoomoo UHD  ->  ZooMoo
 
-CANAIS DA CLARO SEM PAR NA SUA LISTA (119)
+CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
    TV Brasil 2
    Universal TV HD
   A&E HD
@@ -831,7 +831,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (119)
   Cartoonito HD
   Cinecanal
   Cinemax HD ³
-  Combate HD
+  Combate
   Cultura HD
   Curta! HD
   DW-TV
@@ -868,6 +868,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (119)
   Modo viagem HD
   Mosaico Multijogos
   Multishow HD ³
+  Music Box Brazil HD ³
   NHK World Premium
   National Geographic HD ³
   Off HD ³
@@ -921,7 +922,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (119)
   Venus
   Viva HD
   Warner Channel HD
-  Woohoo
+  Woohoo HD
   ZooMoo HD
 
 SEM GRADE NA CLARO (3502)
