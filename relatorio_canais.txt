@@ -792,18 +792,18 @@ CASADOS (797)
   Warner Channel SD  ->  Warner Channel
   Warner Channel SD [LEG]  ->  Warner Channel
   Warner Channel UHD  ->  Warner Channel
-  Woohoo FHD  ->  Woohoo
-  Woohoo H265  ->  Woohoo
-  Woohoo HD  ->  Woohoo
-  Woohoo SD  ->  Woohoo
-  Woohoo UHD  ->  Woohoo
+  Woohoo FHD  ->  Woohoo HD
+  Woohoo H265  ->  Woohoo HD
+  Woohoo HD  ->  Woohoo HD
+  Woohoo SD  ->  Woohoo HD
+  Woohoo UHD  ->  Woohoo HD
   Zoomoo FHD  ->  ZooMoo
   Zoomoo H265  ->  ZooMoo
   Zoomoo HD  ->  ZooMoo
   Zoomoo SD  ->  ZooMoo
   Zoomoo UHD  ->  ZooMoo
 
-CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
+CANAIS DA CLARO SEM PAR NA SUA LISTA (119)
    TV Brasil 2
    Universal TV HD
   A&E HD
@@ -868,7 +868,6 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Modo viagem HD
   Mosaico Multijogos
   Multishow HD ³
-  Music Box Brazil HD ³
   NHK World Premium
   National Geographic HD ³
   Off HD ³
@@ -922,7 +921,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Venus
   Viva HD
   Warner Channel HD
-  Woohoo HD
+  Woohoo
   ZooMoo HD
 
 SEM GRADE NA CLARO (3502)
