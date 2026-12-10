@@ -94,10 +94,10 @@ CASADOS (797)
   CNN Brasil HD  ->  CNN Brasil
   CNN Brasil SD  ->  CNN Brasil
   CNN Brasil UHD  ->  CNN Brasil
-  COMBATE  ->  Combate HD
-  COMBATE 4K  ->  Combate HD
-  COMBATE FHD  ->  Combate HD
-  COMBATE HD  ->  Combate HD
+  COMBATE  ->  Combate
+  COMBATE 4K  ->  Combate
+  COMBATE FHD  ->  Combate
+  COMBATE HD  ->  Combate
   Canal Brasil FHD  ->  Canal Brasil
   Canal Brasil H265  ->  Canal Brasil
   Canal Brasil HD  ->  Canal Brasil
@@ -136,11 +136,11 @@ CASADOS (797)
   Cinemax HD  ->  Cinemax
   Cinemax SD  ->  Cinemax
   Cinemax UHD  ->  Cinemax
-  Combate FHD  ->  Combate HD
-  Combate H265  ->  Combate HD
-  Combate HD  ->  Combate HD
-  Combate SD  ->  Combate HD
-  Combate UHD  ->  Combate HD
+  Combate FHD  ->  Combate
+  Combate H265  ->  Combate
+  Combate HD  ->  Combate
+  Combate SD  ->  Combate
+  Combate UHD  ->  Combate
   Cultura FHD  ->  Cultura
   Cultura H265  ->  Cultura
   Cultura HD  ->  Cultura
@@ -803,7 +803,7 @@ CASADOS (797)
   Zoomoo SD  ->  ZooMoo
   Zoomoo UHD  ->  ZooMoo
 
-CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
+CANAIS DA CLARO SEM PAR NA SUA LISTA (119)
    TV Brasil 2
    Universal TV HD
   A&E HD
@@ -831,7 +831,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Cartoonito HD
   Cinecanal
   Cinemax HD ³
-  Combate
+  Combate HD
   Cultura HD
   Curta! HD
   DW-TV
@@ -864,7 +864,6 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Lifetime HD
   Mega TV
   Mega TV HD
-  Megapix HD ³
   Modo viagem HD
   Mosaico Multijogos
   Multishow HD ³
