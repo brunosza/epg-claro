@@ -803,7 +803,7 @@ CASADOS (797)
   Zoomoo SD  ->  ZooMoo
   Zoomoo UHD  ->  ZooMoo
 
-CANAIS DA CLARO SEM PAR NA SUA LISTA (119)
+CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
    TV Brasil 2
    Universal TV HD
   A&E HD
@@ -864,6 +864,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (119)
   Lifetime HD
   Mega TV
   Mega TV HD
+  Megapix HD ³
   Modo viagem HD
   Mosaico Multijogos
   Multishow HD ³
