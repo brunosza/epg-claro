@@ -570,11 +570,11 @@ CASADOS (797)
   Rede Gospel HD  ->  Rede Gospel
   Rede Gospel SD  ->  Rede Gospel
   Rede Gospel UHD  ->  Rede Gospel
-  Rede Vida FHD  ->  Rede Vida
-  Rede Vida H265  ->  Rede Vida
-  Rede Vida HD  ->  Rede Vida
-  Rede Vida SD  ->  Rede Vida
-  Rede Vida UHD  ->  Rede Vida
+  Rede Vida FHD  ->  Rede Vida HD
+  Rede Vida H265  ->  Rede Vida HD
+  Rede Vida HD  ->  Rede Vida HD
+  Rede Vida SD  ->  Rede Vida HD
+  Rede Vida UHD  ->  Rede Vida HD
   RedeTV! FHD  ->  Rede TV
   RedeTV! H265  ->  Rede TV
   RedeTV! HD  ->  Rede TV
@@ -886,7 +886,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Rede 21
   Rede Gospel HD
   Rede TV HD
-  Rede Vida HD
+  Rede Vida
   SBT HD
   SIC International
   Sextreme
