@@ -263,7 +263,7 @@ CASADOS (797)
   Eurochannel SD  ->  Eurochannel HD
   Eurochannel UHD  ->  Eurochannel HD
   FASHION TV HD  ->  Fashion TV HD
-  FOOD NETWORK  ->  FOOD NETWORK HD
+  FOOD NETWORK  ->  Food Network
   Fashion TV  UHD  ->  Fashion TV HD
   Fashion TV FHD  ->  Fashion TV HD
   Fashion TV H265  ->  Fashion TV HD
@@ -279,11 +279,11 @@ CASADOS (797)
   Fish TV HD  ->  FISH TV
   Fish TV SD  ->  FISH TV
   Fish TV UHD  ->  FISH TV
-  Food Network FHD  ->  FOOD NETWORK HD
-  Food Network H265  ->  FOOD NETWORK HD
-  Food Network HD  ->  FOOD NETWORK HD
-  Food Network SD  ->  FOOD NETWORK HD
-  Food Network UHD  ->  FOOD NETWORK HD
+  Food Network FHD  ->  Food Network
+  Food Network H265  ->  Food Network
+  Food Network HD  ->  Food Network
+  Food Network SD  ->  Food Network
+  Food Network UHD  ->  Food Network
   France 24 FHD  ->  FRANCE 24 HD  [fonte extra 1]
   France 24 H265  ->  FRANCE 24 HD  [fonte extra 1]
   France 24 HD  ->  FRANCE 24 HD  [fonte extra 1]
@@ -843,9 +843,9 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Disney Channel HD ³
   E! HD
   FISH TV HD
+  FOOD NETWORK HD
   FX
   FX HD ³
-  Food Network
   Futura HD
   GNT HD ³
   Gazeta HD
