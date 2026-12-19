@@ -1,7 +1,7 @@
 TVG-ID ERRADO NA LISTA (4) - acerte o EPG destes à mão no TiviMate
   Cartoonito H265  (tvg-id CartoonNetwork.br = Cartoon Network)
-  ESPN FHD²  (tvg-id ESPN4.br = ESPN 4)
-  ESPN HD²  (tvg-id ESPN4.br = ESPN 4)
+  ESPN FHD²  (tvg-id ESPN4.br = ESPN 4 HD)
+  ESPN HD²  (tvg-id ESPN4.br = ESPN 4 HD)
   ESPN HD³  (tvg-id ESPN2.br = ESPN 2)
 
 CASADOS (797)
@@ -225,15 +225,15 @@ CASADOS (797)
   ESPN 3 SD²  ->  ESPN 3 HD  [fonte extra 1]
   ESPN 3 SD³  ->  ESPN 3 HD  [fonte extra 1]
   ESPN 3 UHD  ->  ESPN 3 HD  [fonte extra 1]
-  ESPN 4 4K  ->  ESPN 4  [fonte extra 3]
-  ESPN 4 FHD²  ->  ESPN 4  [fonte extra 3]
-  ESPN 4 FHD¹  ->  ESPN 4  [fonte extra 3]
-  ESPN 4 H265  ->  ESPN 4  [fonte extra 3]
-  ESPN 4 HD²  ->  ESPN 4  [fonte extra 3]
-  ESPN 4 HD¹  ->  ESPN 4  [fonte extra 3]
-  ESPN 4 SD²  ->  ESPN 4  [fonte extra 3]
-  ESPN 4 SD¹  ->  ESPN 4  [fonte extra 3]
-  ESPN 4 UHD  ->  ESPN 4  [fonte extra 3]
+  ESPN 4 4K  ->  ESPN 4 HD  [fonte extra 1]
+  ESPN 4 FHD²  ->  ESPN 4 HD  [fonte extra 1]
+  ESPN 4 FHD¹  ->  ESPN 4 HD  [fonte extra 1]
+  ESPN 4 H265  ->  ESPN 4 HD  [fonte extra 1]
+  ESPN 4 HD²  ->  ESPN 4 HD  [fonte extra 1]
+  ESPN 4 HD¹  ->  ESPN 4 HD  [fonte extra 1]
+  ESPN 4 SD²  ->  ESPN 4 HD  [fonte extra 1]
+  ESPN 4 SD¹  ->  ESPN 4 HD  [fonte extra 1]
+  ESPN 4 UHD  ->  ESPN 4 HD  [fonte extra 1]
   ESPN 4K  ->  ESPN  [fonte extra 1]
   ESPN 5 FHD²  ->  ESPN 5  [fonte extra 1]
   ESPN 5 FHD¹  ->  ESPN 5  [fonte extra 1]
@@ -295,7 +295,7 @@ CASADOS (797)
   Futura SD  ->  Futura
   Futura UHD  ->  Futura
   GLOBO NEWS 4K  ->  GloboNews
-  GLOBO SP 4K  ->  Globo HD
+  GLOBO SP 4K  ->  Globo
   GNT 4K  ->  GNT
   GNT FHD  ->  GNT
   GNT H265  ->  GNT
@@ -307,11 +307,11 @@ CASADOS (797)
   Gazeta HD  ->  Gazeta
   Gazeta SD  ->  Gazeta
   Gazeta UHD  ->  Gazeta
-  Globo SP - São Paulo FHD  ->  Globo HD
-  Globo SP - São Paulo H265  ->  Globo HD
-  Globo SP - São Paulo HD  ->  Globo HD
-  Globo SP - São Paulo SD  ->  Globo HD
-  Globo SP - São Paulo UHD  ->  Globo HD
+  Globo SP - São Paulo FHD  ->  Globo
+  Globo SP - São Paulo H265  ->  Globo
+  Globo SP - São Paulo HD  ->  Globo
+  Globo SP - São Paulo SD  ->  Globo
+  Globo SP - São Paulo UHD  ->  Globo
   GloboNews FHD  ->  GloboNews
   GloboNews H265  ->  GloboNews
   GloboNews HD  ->  GloboNews
@@ -705,9 +705,9 @@ CASADOS (797)
   TV Brasil HD  ->  TV Brasil
   TV Brasil SD  ->  TV Brasil
   TV Brasil UHD  ->  TV Brasil
-  TV GLOBO FHD  ->  Globo HD
-  TV GLOBO HD  ->  Globo HD
-  TV GLOBO SD  ->  Globo HD
+  TV GLOBO FHD  ->  Globo
+  TV GLOBO HD  ->  Globo
+  TV GLOBO SD  ->  Globo
   TV Pai Eterno FHD  ->  TV Pai Eterno
   TV Pai Eterno FHD  ->  TV Pai Eterno
   TV RECORD HD  ->  Record
@@ -849,7 +849,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Futura HD
   GNT HD ³
   Gazeta HD
-  Globo
+  Globo HD
   GloboNews HD ³
   Gloob HD ³
   Gloobinho HD
