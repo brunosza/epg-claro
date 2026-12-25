@@ -295,7 +295,7 @@ CASADOS (797)
   Futura SD  ->  Futura
   Futura UHD  ->  Futura
   GLOBO NEWS 4K  ->  GloboNews
-  GLOBO SP 4K  ->  Globo
+  GLOBO SP 4K  ->  Globo HD
   GNT 4K  ->  GNT
   GNT FHD  ->  GNT
   GNT H265  ->  GNT
@@ -307,11 +307,11 @@ CASADOS (797)
   Gazeta HD  ->  Gazeta
   Gazeta SD  ->  Gazeta
   Gazeta UHD  ->  Gazeta
-  Globo SP - São Paulo FHD  ->  Globo
-  Globo SP - São Paulo H265  ->  Globo
-  Globo SP - São Paulo HD  ->  Globo
-  Globo SP - São Paulo SD  ->  Globo
-  Globo SP - São Paulo UHD  ->  Globo
+  Globo SP - São Paulo FHD  ->  Globo HD
+  Globo SP - São Paulo H265  ->  Globo HD
+  Globo SP - São Paulo HD  ->  Globo HD
+  Globo SP - São Paulo SD  ->  Globo HD
+  Globo SP - São Paulo UHD  ->  Globo HD
   GloboNews FHD  ->  GloboNews
   GloboNews H265  ->  GloboNews
   GloboNews HD  ->  GloboNews
@@ -552,7 +552,7 @@ CASADOS (797)
   Prime Box Brazil SD  ->  Prime Box Brazil
   Prime Box Brazil UHD  ->  Prime Box Brazil
   RECORD SP 4K  ->  Record
-  REDE TV! 4K  ->  Rede TV
+  REDE TV! 4K  ->  Rede TV HD
   RIT FHD  ->  RIT TV
   Record News FHD  ->  Record News 
   Record News H265  ->  Record News 
@@ -575,11 +575,11 @@ CASADOS (797)
   Rede Vida HD  ->  Rede Vida
   Rede Vida SD  ->  Rede Vida
   Rede Vida UHD  ->  Rede Vida
-  RedeTV! FHD  ->  Rede TV
-  RedeTV! H265  ->  Rede TV
-  RedeTV! HD  ->  Rede TV
-  RedeTV! SD  ->  Rede TV
-  RedeTV! UHD  ->  Rede TV
+  RedeTV! FHD  ->  Rede TV HD
+  RedeTV! H265  ->  Rede TV HD
+  RedeTV! HD  ->  Rede TV HD
+  RedeTV! SD  ->  Rede TV HD
+  RedeTV! UHD  ->  Rede TV HD
   SBT SP FHD  ->  SBT
   SBT SP H265  ->  SBT
   SBT SP HD  ->  SBT
@@ -705,9 +705,9 @@ CASADOS (797)
   TV Brasil HD  ->  TV Brasil
   TV Brasil SD  ->  TV Brasil
   TV Brasil UHD  ->  TV Brasil
-  TV GLOBO FHD  ->  Globo
-  TV GLOBO HD  ->  Globo
-  TV GLOBO SD  ->  Globo
+  TV GLOBO FHD  ->  Globo HD
+  TV GLOBO HD  ->  Globo HD
+  TV GLOBO SD  ->  Globo HD
   TV Pai Eterno FHD  ->  TV Pai Eterno
   TV Pai Eterno FHD  ->  TV Pai Eterno
   TV RECORD HD  ->  Record
@@ -849,7 +849,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Futura HD
   GNT HD ³
   Gazeta HD
-  Globo HD
+  Globo
   GloboNews HD ³
   Gloob HD ³
   Gloobinho HD
@@ -885,7 +885,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Record HD
   Rede 21
   Rede Gospel HD
-  Rede TV HD
+  Rede TV
   Rede Vida HD
   SBT HD
   SIC International
