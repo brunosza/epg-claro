@@ -782,16 +782,16 @@ CASADOS (797)
   Viva HD  ->  Viva
   Viva SD  ->  Viva
   Viva UHD  ->  Viva
-  WARNER CHANNEL H265 (CANAIS LEGENDADOS)  ->  Warner Channel
-  WARNER CHANNEL HD (CANAIS LEGENDADOS)  ->  Warner Channel
-  Warner Channel FHD  ->  Warner Channel
-  Warner Channel FHD [LEG]  ->  Warner Channel
-  Warner Channel H265  ->  Warner Channel
-  Warner Channel HD  ->  Warner Channel
-  Warner Channel HD [LEG]  ->  Warner Channel
-  Warner Channel SD  ->  Warner Channel
-  Warner Channel SD [LEG]  ->  Warner Channel
-  Warner Channel UHD  ->  Warner Channel
+  WARNER CHANNEL H265 (CANAIS LEGENDADOS)  ->  Warner Channel HD
+  WARNER CHANNEL HD (CANAIS LEGENDADOS)  ->  Warner Channel HD
+  Warner Channel FHD  ->  Warner Channel HD
+  Warner Channel FHD [LEG]  ->  Warner Channel HD
+  Warner Channel H265  ->  Warner Channel HD
+  Warner Channel HD  ->  Warner Channel HD
+  Warner Channel HD [LEG]  ->  Warner Channel HD
+  Warner Channel SD  ->  Warner Channel HD
+  Warner Channel SD [LEG]  ->  Warner Channel HD
+  Warner Channel UHD  ->  Warner Channel HD
   Woohoo FHD  ->  Woohoo
   Woohoo H265  ->  Woohoo
   Woohoo HD  ->  Woohoo
@@ -921,7 +921,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Travel Box Brasil HD 
   Venus
   Viva HD
-  Warner Channel HD
+  Warner Channel
   Woohoo HD
   ZooMoo HD
 
