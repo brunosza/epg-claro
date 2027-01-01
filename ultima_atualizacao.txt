@@ -12,5 +12,5 @@ Fonte extra https://www.open-epg.com/files/brazil1.xml falhou (HTTPError)
 Fonte extra 3: 318 canais com grade
 797 canais da sua lista ligados à Claro, 3502 sem par (veja relatorio_canais.txt)
 1 títulos com código da Claro limpos
-OK: 195 canais, 40834 programas -> site/epg_claro.xml.gz
-Atualizado em 2026-12-31 15:57 UTC
+OK: 195 canais, 41718 programas -> site/epg_claro.xml.gz
+Atualizado em 2027-01-01 01:08 UTC
