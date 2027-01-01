@@ -295,7 +295,7 @@ CASADOS (797)
   Futura SD  ->  Futura
   Futura UHD  ->  Futura
   GLOBO NEWS 4K  ->  GloboNews
-  GLOBO SP 4K  ->  Globo HD
+  GLOBO SP 4K  ->  Globo
   GNT 4K  ->  GNT
   GNT FHD  ->  GNT
   GNT H265  ->  GNT
@@ -307,11 +307,11 @@ CASADOS (797)
   Gazeta HD  ->  Gazeta
   Gazeta SD  ->  Gazeta
   Gazeta UHD  ->  Gazeta
-  Globo SP - São Paulo FHD  ->  Globo HD
-  Globo SP - São Paulo H265  ->  Globo HD
-  Globo SP - São Paulo HD  ->  Globo HD
-  Globo SP - São Paulo SD  ->  Globo HD
-  Globo SP - São Paulo UHD  ->  Globo HD
+  Globo SP - São Paulo FHD  ->  Globo
+  Globo SP - São Paulo H265  ->  Globo
+  Globo SP - São Paulo HD  ->  Globo
+  Globo SP - São Paulo SD  ->  Globo
+  Globo SP - São Paulo UHD  ->  Globo
   GloboNews FHD  ->  GloboNews
   GloboNews H265  ->  GloboNews
   GloboNews HD  ->  GloboNews
@@ -705,9 +705,9 @@ CASADOS (797)
   TV Brasil HD  ->  TV Brasil
   TV Brasil SD  ->  TV Brasil
   TV Brasil UHD  ->  TV Brasil
-  TV GLOBO FHD  ->  Globo HD
-  TV GLOBO HD  ->  Globo HD
-  TV GLOBO SD  ->  Globo HD
+  TV GLOBO FHD  ->  Globo
+  TV GLOBO HD  ->  Globo
+  TV GLOBO SD  ->  Globo
   TV Pai Eterno FHD  ->  TV Pai Eterno
   TV Pai Eterno FHD  ->  TV Pai Eterno
   TV RECORD HD  ->  Record
@@ -803,7 +803,7 @@ CASADOS (797)
   Zoomoo SD  ->  ZooMoo
   Zoomoo UHD  ->  ZooMoo
 
-CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
+CANAIS DA CLARO SEM PAR NA SUA LISTA (119)
    TV Brasil 2
    Universal TV HD
   A&E HD
@@ -849,7 +849,7 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Futura HD
   GNT HD ³
   Gazeta HD
-  Globo
+  Globo HD
   GloboNews HD ³
   Gloob HD ³
   Gloobinho HD
@@ -918,7 +918,6 @@ CANAIS DA CLARO SEM PAR NA SUA LISTA (120)
   Terra Viva
   The History Channel
   Tnt novelas HD
-  Travel Box Brasil HD 
   Venus
   Viva HD
   Warner Channel HD
